@@ -15,15 +15,23 @@ Today brings plans, active reminders and pinned notes together. Search across al
 
 ## Preview
 
-These previews use sample data and the app’s artwork. Android layouts may vary.
+### Two themes. One experience.
 
-| Today | When | Notes |
-| --- | --- | --- |
-| ![Today](previews/OLED-Today.png) | ![When](previews/Paper-When.png) | ![Notes](previews/OLED-Notes.png) |
+| OLED Black | Paper White |
+|:---:|:---:|
+| <img src="previews/OLED-Today.png" width="320"> | <img src="previews/Paper-Today.png" width="320"> |
 
-| Plans | Fixes | Lock |
-| --- | --- | --- |
-| ![Plans](previews/Paper-Plans.png) | ![Fixes](previews/Paper-Fixes.png) | ![Lock](previews/OLED-Lock.png) |
+### Explore Nexo
+
+| Notes | When | Plans |
+|:---:|:---:|:---:|
+| ![](previews/OLED-Notes.png) | ![](previews/Paper-When.png) | ![](previews/Paper-Plans.png) |
+
+| Fixes | Privacy Lock |
+|:---:|:---:|
+| <img src="previews/Paper-Fixes.png" width="280"> | <img src="previews/OLED-Lock.png" width="280"> |
+
+*UI previews recreated using Nexo's original artwork and sample data.*
 
 ## Try a reminder
 
