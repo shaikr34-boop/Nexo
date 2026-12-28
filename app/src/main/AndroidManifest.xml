@@ -1,0 +1,22 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="com.nexo.life" android:versionCode="11" android:versionName="2.0">
+<uses-permission android:name="android.permission.USE_BIOMETRIC"/>
+<uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM"/>
+<uses-permission android:name="android.permission.VIBRATE"/>
+<uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+<uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE"/>
+<uses-sdk android:minSdkVersion="26" android:targetSdkVersion="34"/>
+<uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+<uses-permission android:name="android.permission.READ_CALENDAR"/>
+<uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+<uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
+<application android:theme="@style/AppTheme" android:label="Nexo" android:icon="@drawable/nexo_icon" android:allowBackup="false" android:fullBackupContent="false" android:dataExtractionRules="@xml/no_data_transfer" android:usesCleartextTraffic="false" android:debuggable="false" android:supportsRtl="true">
+<activity android:name=".MainActivity" android:exported="true" android:configChanges="keyboardHidden|orientation|screenSize">
+<intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+
+</activity>
+<receiver android:name=".Shortcuts" android:exported="false" android:label="Nexo shortcuts"><intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE"/></intent-filter><meta-data android:name="android.appwidget.provider" android:resource="@xml/shortcuts_info"/></receiver>
+<receiver android:name=".Wake" android:exported="false"><intent-filter><action android:name="android.intent.action.BOOT_COMPLETED"/><action android:name="android.intent.action.MY_PACKAGE_REPLACED"/><action android:name="android.intent.action.TIME_SET"/><action android:name="android.intent.action.TIMEZONE_CHANGED"/><action android:name="android.app.action.SCHEDULE_EXACT_ALARM_PERMISSION_STATE_CHANGED"/></intent-filter></receiver>
+<service android:name=".Watcher" android:exported="false" android:foregroundServiceType="specialUse"><property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="User-enabled continuous local Wi-Fi, battery, power and audio output transition reminders with a visible stop control"/></service>
+<service android:name=".RuleJob" android:permission="android.permission.BIND_JOB_SERVICE" android:exported="true"/>
+</application>
+</manifest>

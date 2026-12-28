@@ -1,0 +1,16 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'com.nexo.life'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'com.nexo.life'
+        minSdk 26
+        targetSdk 34
+        versionCode 11
+        versionName "2.0"
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+}
