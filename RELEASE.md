@@ -1,18 +1,33 @@
-## Nexo 2.0 · First public release
+# Nexo 2.0
 
-This first public build brings notes, conditional reminders, saved fixes and linked plans together on Android.
+A privacy-first Android productivity app designed to help you
+remember, organize and adapt to your everyday life.
 
-- Search all four sections from Today.
-- Create one-time reminders in everyday English or set recurring Wi-Fi, power, battery and audio conditions.
-- Choose Paper White or OLED Black, customize motion and add home-screen shortcuts.
-- Keep records encrypted locally with optional password-protected exports.
+## Features
 
-### Getting started
+- Context-aware reminders based on Wi-Fi, charging, battery
+  level and audio connections.
+- One-time and recurring reminders.
+- Personal notes with optional photos and tags.
+- Personal troubleshooting database.
+- Linked scheduling with automatic shift previews.
+- Universal search across all four modules.
+- OLED black and Paper White themes.
+- Adaptive refresh rate support up to 120 Hz.
+- Encrypted local storage and password-protected backups.
+- No Internet permission, accounts or cloud dependency.
 
-Download **Nexo-v2.0.apk** under Assets on Android 8.0 or newer. Set a device screen lock before opening Nexo. For a quick test, enter “Check laundry in 2 minutes”, enable the background alert checkbox, allow notifications and press Home.
+## Requirements
 
-### Testing notes
+- Android 8.0 or later.
+- Approximately 1 MB of available storage for the APK.
+- Device screen lock enabled.
 
-The Java suite passed 9,584 checks. Background timing and refresh rates vary by device. Please report issues using sample data and include your Android version and phone model.
+## Privacy
 
-If you tested an earlier privately signed APK, export your encrypted backup before changing installations. A different signing certificate prevents an in-place update.
+Your information stays on your device unless you explicitly
+export a backup. No advertisements, analytics or tracking.
+
+## Feedback
+
+Please report bugs and feature requests through GitHub Issues.
