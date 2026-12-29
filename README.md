@@ -2,6 +2,8 @@
 
 Nexo is a local-first Android app for notes, reminders, troubleshooting and planning. It works without an account or an internet connection.
 
+[![Download APK](https://img.shields.io/badge/Download-Nexo%202.0-000000?style=for-the-badge&logo=android&logoColor=white)](https://github.com/shaikr34-boop/Nexo/releases/tag/v2.0)
+
 **[Browse releases](../../releases)** · Android 8.0 or newer · Java · Native Android Views
 
 ## A day with Nexo
